@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>プライバシーポリシー | かんたん!Vlog作成</title>
+<style>
+  :root { --bg: #F3FAFE; --text: #14324A; --sub: #4A6478; --card: #FFFFFF; --line: #D6E6F0; --accent: #E2574C; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0E1E2B; --text: #E6F0F7; --sub: #A9BDCC; --card: #15293A; --line: #26405A; --accent: #FF8A7F; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.8 system-ui, -apple-system, "Hiragino Sans", "Noto Sans JP", sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 26px; line-height: 1.4; margin: 0 0 4px; }
+  .date { color: var(--sub); font-size: 13px; margin: 0 0 24px; }
+  section { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px 20px; margin: 0 0 16px; }
+  h2 { font-size: 18px; margin: 0 0 8px; }
+  p, ul { margin: 0 0 8px; }
+  ul { padding-left: 1.2em; }
+  li { margin: 0 0 4px; }
+  a { color: var(--accent); }
+  .lead { margin: 0 0 24px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>プライバシーポリシー</h1>
+  <p class="date">かんたん!Vlog作成(Android アプリ)/ 2026年12月2日 制定</p>
+
+  <p class="lead">「かんたん!Vlog作成」(以下「本アプリ」)は、スマートフォンの中の写真・動画から縦長の動画(Vlog)を作るアプリです。本アプリが扱う情報と、その使い方を説明します。</p>
+
+  <section>
+    <h2>1. 写真・動画</h2>
+    <ul>
+      <li>利用者が選んだ期間の写真・動画を、動画を作るために端末の中で読み込みます。</li>
+      <li>写真・動画を本アプリの運営者や第三者のサーバーに送信することはありません。</li>
+      <li>作った動画と編集の内容(どの写真・動画を使うか、テキストなど)は、端末の中だけに保存します。</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>2. 位置情報(撮影場所)</h2>
+    <ul>
+      <li>写真・動画に記録された撮影場所を端末の中で読み、撮った場所の都道府県名・市区町村名を動画のテキストとして表示するために使います(例:「神奈川県」「箱根町」)。</li>
+      <li>都道府県・市区町村を調べる地図のデータはアプリの中に入っており、位置情報を外部に送信することはありません。</li>
+      <li>この機能は、アプリの「設定・情報」の「場所のテキスト」でオフにできます。</li>
+      <li>端末の現在地は取得しません。</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>3. 完成させた動画のメタデータ</h2>
+    <p>本アプリで完成させた動画からは、撮影場所(位置情報)・撮影日時・機種名などのメタデータを消してから保存・共有します。</p>
+  </section>
+
+  <section>
+    <h2>4. 端末の中の AI(顔の検出)と、Google に送られる情報</h2>
+    <ul>
+      <li>写真の選び方(人が写った写真を優先する、目をつぶった写真を避けるなど)のために、Google の ML Kit(顔検出)を使います。</li>
+      <li>顔の検出は、アプリに組み込んだモデルで端末の中だけで行います。<strong>写真・動画・顔の情報・位置情報を送信することはありません。</strong></li>
+      <li>ML Kit は、機能の不具合の調査(診断)と利用状況の分析のために、次の情報を Google に送ります。
+        <ul>
+          <li>端末の情報:メーカー・機種・OS のバージョンとビルド・使える機械学習用のハードウェア</li>
+          <li>アプリの情報:パッケージ名・アプリのバージョン</li>
+          <li>インストールごとの ID(利用者や端末を特定するためのものではありません)</li>
+          <li>処理の情報:処理にかかった時間などの性能、設定(画像の形式・解像度)、入力・出力の大きさ、機能のバージョン、出来事の種類(初期化・検出など)、エラーコード</li>
+        </ul>
+      </li>
+      <li>これらの情報は HTTPS で暗号化して送られ、Google から第三者に渡されることはありません。詳しくは Google の <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit のデータの開示</a> と <a href="https://developers.google.com/ml-kit/terms">ML Kit 利用規約</a> をご覧ください。</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>5. 通知</h2>
+    <ul>
+      <li>写真・動画をたくさん撮った日の翌朝に「昨日の写真で Vlog を作成しませんか?」とお知らせします。</li>
+      <li>そのために、前の日に撮った写真・動画の枚数だけを端末の中で数えます(中身は見ません。送信もしません)。</li>
+      <li>お知らせは、アプリの「設定・情報」または端末の設定でオフにできます。</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>6. 共有</h2>
+    <p>利用者が「共有」を選んだときだけ、作った動画と共有用の文章を、利用者が選んだアプリ(LINE・Instagram など)に渡します。渡したあとの扱いは、それぞれのアプリの規約によります。</p>
+  </section>
+
+  <section>
+    <h2>7. 本アプリが行わないこと</h2>
+    <ul>
+      <li>広告の表示</li>
+      <li>利用状況の分析(アナリティクス)ツールの組み込み(上の 4. の ML Kit が送る情報を除く)</li>
+      <li>アカウントの作成・ログイン</li>
+      <li>個人情報の販売・第三者への提供</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>8. データの削除</h2>
+    <p>本アプリが端末の中に保存したデータ(作った動画の一覧・編集の内容・素材を調べた結果・設定)は、アプリをアンインストールすると削除されます。端末の「動画」フォルダ(Movies/かんたんVlog)に保存した動画は、端末の写真アプリなどから削除できます。</p>
+  </section>
+
+  <section>
+    <h2>9. このポリシーの変更</h2>
+    <p>内容を変更するときは、このページでお知らせします。</p>
+  </section>
+
+  <section>
+    <h2>10. お問い合わせ</h2>
+    <p>メール:<a href="mailto:support@example.com">support@example.com</a></p>
+  </section>
+</main>
+</body>
+</html>
